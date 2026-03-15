@@ -1,0 +1,20 @@
+.venv/
+.venv312/
+__pycache__/
+*.pyc
+dev-ignore/
+report.md
+eval_bundle/
+.tmp/
+.tmp2/
+.pytest_cache/
+nanochat.egg-info/
+pytest-cache-files-*/
+
+# Secrets
+.env
+ai_ssh_key.pem
+
+# Local setup
+CLAUDE.md
+wandb/
